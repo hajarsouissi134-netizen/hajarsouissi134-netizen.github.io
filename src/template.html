@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hajar Souissi — Future ingénieure, technologies industrielles pour l’usine du futur</title>
+<meta name="description" content="Portfolio de Hajar Souissi, étudiante en Master 2 Technologies Industrielles pour l’Usine du Futur à l’UM6P. Recherche d’un stage PFE de 6 mois à partir de février 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1c1e21;
+  --panel:#24272b;
+  --line:#3a3e44;
+  --line-soft:#2c3035;
+  --ink:#eceae4;
+  --muted:#a9acb0;
+  --red:#e5322d;
+  --red-text:#ff6b5f;
+  --paper:#ecebe5;
+  --paper-ink:#1c1e21;
+  --paper-muted:#55585d;
+  --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --sans:"Archivo", "Helvetica Neue", sans-serif;
+  --pad:clamp(20px, 5vw, 72px);
+  --max:1280px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:17px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+p,li,h1,h2,h3{text-wrap:pretty}
+::selection{background:var(--red);color:#fff}
+
+/* Focus visible */
+:focus{outline:none}
+:focus-visible{outline:3px solid var(--red-text);outline-offset:3px;border-radius:2px}
+.paper :focus-visible{outline-color:var(--red)}
+
+.skip{position:absolute;left:12px;top:-60px;background:var(--red);color:#fff;padding:10px 16px;font-family:var(--mono);font-size:14px;z-index:100;text-decoration:none}
+.skip:focus{top:12px}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== Header ===== */
+.top{
+  position:sticky;top:0;z-index:50;
+  background:rgba(28,30,33,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.top .wrap{display:flex;align-items:center;gap:24px;height:60px}
+.brand{font-family:var(--mono);font-weight:600;font-size:14px;letter-spacing:.08em;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand b{display:inline-grid;place-items:center;width:30px;height:30px;background:var(--red);color:#fff;font-weight:600}
+.nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  font-family:var(--mono);font-size:13px;text-decoration:none;color:var(--muted);
+  padding:8px 10px;white-space:nowrap;border:1px solid transparent;
+}
+.nav a span{color:var(--red-text);margin-right:6px}
+.nav a:hover,.nav a[aria-current="true"]{color:var(--ink);border-color:var(--line)}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.grid-bg{
+  position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(var(--line-soft) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line-soft) 1px, transparent 1px);
+  background-size:48px 48px;
+  mask-image:radial-gradient(ellipse at 70% 40%, #000 20%, transparent 75%);
+  -webkit-mask-image:radial-gradient(ellipse at 70% 40%, #000 20%, transparent 75%);
+}
+.hero .wrap{position:relative;padding-top:clamp(48px,9vw,120px);padding-bottom:clamp(40px,7vw,96px)}
+.tag-line{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.tag-line .sep{width:28px;height:1px;background:var(--line)}
+.hero h1{
+  margin:20px 0 0;font-weight:900;font-stretch:62%;
+  font-size:clamp(76px, 17vw, 236px);line-height:.84;letter-spacing:-.01em;text-transform:uppercase;
+}
+.hero h1 .l2{display:block;color:transparent;-webkit-text-stroke:2px var(--ink);padding-left:clamp(0px,9vw,140px)}
+.hero h1 .dot{color:var(--red)}
+.hero-foot{
+  margin-top:clamp(32px,5vw,56px);
+  display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end
+}
+.role{font-size:clamp(20px,2.2vw,28px);line-height:1.3;font-weight:500;font-stretch:90%;max-width:30ch;margin:0}
+.role em{font-style:normal;color:var(--red-text)}
+
+/* Status plate */
+.plate{border:1px solid var(--line);background:var(--panel);font-family:var(--mono);font-size:14px}
+.plate-h{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.led{width:10px;height:10px;border-radius:50%;background:#3ad37a;box-shadow:0 0 0 3px rgba(58,211,122,.18), 0 0 12px rgba(58,211,122,.6);animation:blink 1.6s steps(2,end) infinite}
+@keyframes blink{50%{opacity:.35}}
+.plate dl{margin:0;display:grid;grid-template-columns:auto 1fr}
+.plate dt,.plate dd{margin:0;padding:10px 14px;border-bottom:1px solid var(--line-soft)}
+.plate dt{color:var(--muted);text-transform:uppercase;font-size:12px;letter-spacing:.08em;padding-top:12px}
+.plate dd{color:var(--ink);font-weight:500}
+.plate dl > :nth-last-child(-n+2){border-bottom:0}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{
+  font-family:var(--mono);font-size:14px;font-weight:500;text-decoration:none;
+  display:inline-flex;align-items:center;gap:10px;padding:14px 20px;min-height:48px;
+  border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+.btn.primary:hover{background:#c4241f;border-color:#c4241f;color:#fff}
+
+/* ===== Conveyor ===== */
+.conveyor{border-bottom:1px solid var(--line);overflow:hidden;background:var(--bg);position:relative}
+.conveyor::before,.conveyor::after{content:"";position:absolute;left:0;right:0;height:6px;background:repeating-linear-gradient(90deg,var(--line) 0 2px,transparent 2px 18px);z-index:1}
+.conveyor::before{top:0}.conveyor::after{bottom:0}
+.belt{display:flex;width:max-content;animation:run 48s linear infinite}
+.belt ul{display:flex;list-style:none;margin:0;padding:22px 0}
+.belt li{font-family:var(--mono);font-size:15px;padding:0 22px;white-space:nowrap;color:var(--muted);display:flex;align-items:center;gap:22px}
+.belt li::after{content:"";width:8px;height:8px;background:var(--red);transform:rotate(45deg)}
+@keyframes run{to{transform:translateX(-50%)}}
+.conveyor:hover .belt{animation-play-state:paused}
+
+/* ===== Section scaffolding ===== */
+section.block{padding:clamp(64px,10vw,128px) 0;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,3vw,40px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.sec-no{font-family:var(--mono);font-size:13px;color:var(--red-text);letter-spacing:.1em;border:1px solid currentColor;padding:6px 10px;align-self:start;margin-top:10px}
+.paper .sec-no{color:var(--red)}
+.sec-head h2{margin:0;font-weight:800;font-stretch:70%;font-size:clamp(44px,7vw,96px);line-height:.92;text-transform:uppercase;letter-spacing:-.005em}
+.sec-head p{grid-column:2;margin:14px 0 0;color:var(--muted);max-width:60ch;font-family:var(--mono);font-size:14px}
+.paper .sec-head p{color:var(--paper-muted)}
+
+/* ===== À propos ===== */
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start}
+.portrait{position:relative;margin:0}
+.portrait .frame{position:relative;padding:14px;border:1px solid var(--line)}
+.portrait img{width:100%;aspect-ratio:1/1;object-fit:cover;filter:saturate(1.02)}
+.portrait .cm{position:absolute;width:18px;height:18px;border-color:var(--red);border-style:solid}
+.cm.tl{top:-1px;left:-1px;border-width:3px 0 0 3px}
+.cm.tr{top:-1px;right:-1px;border-width:3px 3px 0 0}
+.cm.bl{bottom:-1px;left:-1px;border-width:0 0 3px 3px}
+.cm.br{bottom:-1px;right:-1px;border-width:0 3px 3px 0}
+.portrait figcaption{display:flex;justify-content:space-between;gap:12px;font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:12px;text-transform:uppercase;letter-spacing:.08em}
+.about-text .lead{font-size:clamp(22px,2.4vw,30px);line-height:1.35;font-weight:500;font-stretch:92%;margin:0 0 28px}
+.about-text .lead mark{background:none;color:var(--red-text)}
+.about-text p{color:#d3d2cd;margin:0 0 18px;max-width:62ch}
+.facts{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.facts li{padding:18px 16px 0 0;border-right:1px solid var(--line-soft);margin-right:16px}
+.facts li:last-child{border-right:0}
+.facts .k{display:block;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.facts .v{display:block;font-weight:700;font-stretch:80%;font-size:22px;line-height:1.2;margin-top:6px}
+
+/* ===== Formation (timeline) ===== */
+.edu{list-style:none;margin:0;padding:0;position:relative}
+.edu li{
+  display:grid;grid-template-columns:minmax(150px,220px) 1fr auto;gap:clamp(16px,3vw,40px);
+  padding:28px 0;border-top:1px solid var(--line);align-items:baseline;position:relative;
+}
+.edu li:last-child{border-bottom:1px solid var(--line)}
+.edu .when{font-family:var(--mono);font-size:14px;color:var(--muted)}
+.edu h3{margin:0;font-weight:700;font-stretch:85%;font-size:clamp(20px,2.2vw,28px);line-height:1.2}
+.edu .where{margin:6px 0 0;color:var(--muted);font-size:15px}
+.edu .lvl{font-family:var(--mono);font-size:12px;letter-spacing:.1em;border:1px solid var(--line);padding:4px 8px;color:var(--muted);white-space:nowrap}
+.edu li.now .lvl{border-color:var(--red-text);color:var(--red-text)}
+.edu li.now::before{content:"";position:absolute;left:0;top:-1px;width:120px;height:3px;background:var(--red)}
+
+/* ===== Expériences (log) ===== */
+.log{display:grid;gap:20px}
+.entry{
+  display:grid;grid-template-columns:minmax(180px,260px) 1fr;gap:0;
+  border:1px solid var(--line);background:var(--panel);
+}
+.entry-side{padding:24px;border-right:1px solid var(--line);font-family:var(--mono);font-size:13px;display:flex;flex-direction:column;gap:14px}
+.entry-side .id{color:var(--red-text);letter-spacing:.1em}
+.entry-side .date{color:var(--ink);font-size:14px;font-weight:500}
+.entry-side .co{color:var(--muted);line-height:1.5}
+.entry-main{padding:24px clamp(20px,3vw,36px)}
+.entry-main .type{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.entry-main h3{margin:8px 0 6px;font-weight:700;font-stretch:85%;font-size:clamp(22px,2.4vw,30px);line-height:1.15}
+.entry-main .org{margin:0 0 18px;font-size:16px;color:#d3d2cd}
+.entry-main .org strong{color:var(--ink)}
+.entry-main ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.entry-main li{position:relative;padding-left:28px;color:#d3d2cd;max-width:70ch}
+.entry-main li::before{content:"→";position:absolute;left:0;color:var(--red-text);font-family:var(--mono)}
+
+/* ===== Projets ===== */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.filter{
+  font-family:var(--mono);font-size:14px;min-height:44px;padding:10px 16px;cursor:pointer;
+  background:transparent;color:var(--ink);border:1px solid var(--line);
+  display:inline-flex;align-items:center;gap:10px;transition:border-color .2s,background .2s,color .2s;
+}
+.filter .n{font-size:12px;color:var(--muted)}
+.filter:hover{border-color:var(--ink)}
+.filter[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.filter[aria-pressed="true"] .n{color:#ffe1de}
+.count{font-family:var(--mono);font-size:13px;color:var(--muted);margin:0 0 20px}
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);list-style:none;margin:0;padding:0}
+.project{background:var(--bg);padding:26px 24px 28px;display:flex;flex-direction:column;gap:14px;min-height:280px;position:relative;transition:background .25s}
+.project:hover{background:var(--panel)}
+.project[hidden]{display:none}
+.p-top{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--muted)}
+.p-top .ref{color:var(--red-text)}
+.project h3{margin:0;font-weight:700;font-stretch:82%;font-size:23px;line-height:1.18}
+.project p{margin:0;color:#c9c8c3;font-size:15.5px}
+.chips{list-style:none;margin:auto 0 0;padding:14px 0 0;display:flex;flex-wrap:wrap;gap:6px;border-top:1px dashed var(--line)}
+.chips li{font-family:var(--mono);font-size:12px;padding:4px 8px;background:var(--line-soft);color:var(--ink)}
+.project .cat{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+
+/* ===== Compétences (paper datasheet) ===== */
+.paper{background:var(--paper);color:var(--paper-ink)}
+.paper .sec-head h2{color:var(--paper-ink)}
+.sheet{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));border-top:2px solid var(--paper-ink)}
+.sheet h3{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0;padding:16px 0;border-bottom:1px solid var(--paper-ink);display:flex;justify-content:space-between}
+.sheet h3 span{color:var(--red)}
+.col-pro{grid-column:span 6;padding-right:clamp(16px,3vw,40px);border-right:1px solid #c9c7bf}
+.col-it{grid-column:span 6;padding-left:clamp(16px,3vw,40px)}
+.spec{list-style:none;margin:0;padding:0}
+.spec li{display:grid;grid-template-columns:minmax(130px,38%) 1fr;gap:16px;padding:16px 0;border-bottom:1px solid #c9c7bf}
+.spec .k{font-weight:700;font-stretch:85%;font-size:17px;line-height:1.3}
+.spec .v{font-size:15.5px;color:#34363a}
+.tools{display:flex;flex-wrap:wrap;gap:6px}
+.tools span{font-family:var(--mono);font-size:13px;border:1px solid #a9a79f;padding:3px 8px;background:#f6f5f0}
+.sheet-bottom{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:48px}
+.traits{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px;padding-top:16px}
+.traits li{font-weight:600;font-stretch:88%;font-size:17px;padding:10px 14px;border:1.5px solid var(--paper-ink)}
+.langs{list-style:none;margin:0;padding:0}
+.langs li{display:grid;grid-template-columns:110px 1fr auto;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid #c9c7bf}
+.langs .name{font-weight:700;font-stretch:85%;font-size:18px}
+.langs .bar{display:grid;grid-template-columns:repeat(6,1fr);gap:3px;height:12px}
+.langs .bar i{background:#d3d1c9}
+.langs .bar i.on{background:var(--paper-ink)}
+.langs .lv{font-family:var(--mono);font-size:13px;min-width:80px;text-align:right}
+.note{font-family:var(--mono);font-size:12px;color:var(--paper-muted);margin-top:10px}
+
+/* ===== Contact ===== */
+.contact{padding:clamp(72px,11vw,140px) 0 48px;position:relative;overflow:hidden}
+.contact h2{margin:0;font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(56px,11vw,168px);line-height:.88}
+.contact h2 .o{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.contact .intro{max-width:56ch;color:#d3d2cd;margin:28px 0 40px;font-size:18px}
+.channels{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line)}
+.channels li{border-right:1px solid var(--line)}
+.channels li:last-child{border-right:0}
+.channels a,.channels .static{display:flex;flex-direction:column;gap:8px;padding:24px;text-decoration:none;height:100%;transition:background .2s}
+.channels a:hover{background:var(--red)}
+.channels a:hover .k{color:#ffe1de}
+.channels .k{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.channels .v{font-weight:600;font-stretch:88%;font-size:clamp(18px,1.8vw,22px);word-break:break-word}
+footer{border-top:1px solid var(--line);padding:24px 0 32px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+/* ===== Reveal ===== */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.no-js .reveal{opacity:1;transform:none}
+
+/* ===== Responsive ===== */
+@media (max-width:900px){
+  .hero-foot{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr}
+  .portrait{max-width:420px}
+  .entry{grid-template-columns:1fr}
+  .entry-side{border-right:0;border-bottom:1px solid var(--line);flex-direction:row;flex-wrap:wrap;gap:8px 20px;padding:16px 20px}
+  .col-pro,.col-it{grid-column:1/-1;padding:0;border-right:0}
+  .col-it{margin-top:40px}
+  .sheet-bottom{grid-template-columns:1fr;gap:40px}
+  .channels{grid-template-columns:1fr}
+  .channels li{border-right:0;border-bottom:1px solid var(--line)}
+  .channels li:last-child{border-bottom:0}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .brand .full{display:none}
+  .top .wrap{gap:12px}
+  .hero h1 .l2{-webkit-text-stroke:1.5px var(--ink)}
+  .sec-head{grid-template-columns:1fr}
+  .sec-head p{grid-column:1}
+  .sec-no{justify-self:start;margin:0}
+  .edu li{grid-template-columns:1fr;gap:6px}
+  .edu .lvl{justify-self:start;margin-top:8px}
+  .facts{grid-template-columns:1fr}
+  .facts li{border-right:0;margin-right:0;border-bottom:1px solid var(--line-soft);padding:14px 0}
+  .spec li{grid-template-columns:1fr;gap:8px}
+  .langs li{grid-template-columns:90px 1fr auto}
+}
+
+/* ===== Reduced motion ===== */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+  .belt{flex-wrap:wrap;width:auto}
+  .belt ul[aria-hidden="true"]{display:none}
+  .belt ul{flex-wrap:wrap;padding:16px var(--pad);row-gap:10px}
+}
+</style>
+</head>
+<body class="no-js">
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#accueil" aria-label="Hajar Souissi — retour en haut"><b>HS</b><span class="full">HAJAR SOUISSI</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#a-propos"><span>01</span>À propos</a>
+      <a href="#formation"><span>02</span>Formation</a>
+      <a href="#experiences"><span>03</span>Expériences</a>
+      <a href="#projets"><span>04</span>Projets</a>
+      <a href="#competences"><span>05</span>Compétences</a>
+      <a href="#contact"><span>06</span>Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="accueil" aria-labelledby="titre">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="tag-line"><span>Génie industriel</span><span class="sep" aria-hidden="true"></span><span>Usine du futur</span><span class="sep" aria-hidden="true"></span><span>UM6P · Benguerir</span></p>
+    <h1 id="titre">Hajar<span class="dot">.</span><span class="l2">Souissi</span></h1>
+    <div class="hero-foot">
+      <div>
+        <p class="role">Future ingénieure en génie industriel — <em>technologies industrielles pour l’usine du futur</em>.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#contact">Me contacter <span aria-hidden="true">→</span></a>
+          <a class="btn" href="#projets">Voir les projets</a>
+        </div>
+      </div>
+      <div class="plate" role="group" aria-label="Disponibilité">
+        <div class="plate-h"><span class="led" aria-hidden="true"></span>État : en recherche de stage</div>
+        <dl>
+          <dt>Type</dt><dd>Stage PFE</dd>
+          <dt>Durée</dt><dd>6 mois</dd>
+          <dt>Début</dt><dd>À partir de février 2027</dd>
+          <dt>Base</dt><dd>Benguerir, Maroc</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONVEYOR ===== -->
+<div class="conveyor" aria-label="Outils maîtrisés">
+  <div class="belt">
+    <ul>
+      <li>TIA Portal</li><li>Siemens S7-1500</li><li>OPC UA</li><li>PROFINET</li><li>KEPServerEX</li><li>UA Expert</li><li>Node-RED</li><li>MATLAB/Simulink</li><li>Arena</li><li>DWSIM</li><li>SolidWorks</li><li>CATIA V5</li><li>Cameo · SysML</li><li>Unity 3D</li><li>Power BI</li><li>Python</li><li>Arduino · ESP</li><li>Lean Manufacturing</li>
+    </ul>
+    <ul aria-hidden="true">
+      <li>TIA Portal</li><li>Siemens S7-1500</li><li>OPC UA</li><li>PROFINET</li><li>KEPServerEX</li><li>UA Expert</li><li>Node-RED</li><li>MATLAB/Simulink</li><li>Arena</li><li>DWSIM</li><li>SolidWorks</li><li>CATIA V5</li><li>Cameo · SysML</li><li>Unity 3D</li><li>Power BI</li><li>Python</li><li>Arduino · ESP</li><li>Lean Manufacturing</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== 01 À PROPOS ===== -->
+<section class="block" id="a-propos" aria-labelledby="h-about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">01</span>
+      <h2 id="h-about">À propos</h2>
+    </div>
+    <div class="about">
+      <figure class="portrait reveal">
+        <div class="frame">
+          <span class="cm tl" aria-hidden="true"></span><span class="cm tr" aria-hidden="true"></span>
+          <span class="cm bl" aria-hidden="true"></span><span class="cm br" aria-hidden="true"></span>
+          <img src="__PHOTO__" width="400" height="400" alt="Portrait de Hajar Souissi, souriante, en veste rouge sur fond gris anthracite">
+        </div>
+        <figcaption><span>Hajar Souissi</span><span>Master 2 · TIUF</span></figcaption>
+      </figure>
+      <div class="about-text reveal">
+        <p class="lead">Étudiante en 2ᵉ année de Master Technologies Industrielles pour l’Usine du Futur à l’UM6P, je cherche un <mark>stage PFE de 6 mois à partir de février 2027</mark>.</p>
+        <p>Titulaire d’un DUT en Génie Industriel et Maintenance et d’une Licence en Mécatronique et Intelligence Artificielle, j’ai acquis une expérience en environnement industriel chez OCP et SAFIEC, notamment en maintenance préventive, analyse des défaillances et étude des systèmes industriels.</p>
+        <p>Mon parcours relie le terrain et le numérique : automatisation, communication industrielle, simulation de procédés et modélisation 3D.</p>
+        <ul class="facts">
+          <li><span class="k">Formation</span><span class="v">Green Tech Institute — UM6P</span></li>
+          <li><span class="k">Terrain</span><span class="v">OCP · SAFIEC</span></li>
+          <li><span class="k">Langues</span><span class="v">Arabe · Français · Anglais</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 02 FORMATION ===== -->
+<section class="block" id="formation" aria-labelledby="h-edu">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">02</span>
+      <h2 id="h-edu">Diplômes et formations</h2>
+    </div>
+    <ol class="edu" reversed>
+      <li class="now reveal">
+        <span class="when">Depuis sept. 2025</span>
+        <div><h3>Master en Technologies Industrielles pour l’Usine du Futur</h3><p class="where">Green Tech Institute — UM6P · Benguerir, Maroc</p></div>
+        <span class="lvl">EN COURS</span>
+      </li>
+      <li class="reveal">
+        <span class="when">Sept. 2024 — juin 2025</span>
+        <div><h3>Licence en Mécatronique et Intelligence Artificielle</h3><p class="where">École Supérieure de Technologie · Safi, Maroc</p></div>
+        <span class="lvl">LICENCE</span>
+      </li>
+      <li class="reveal">
+        <span class="when">Sept. 2022 — juin 2024</span>
+        <div><h3>DUT en Génie Industriel et Maintenance</h3><p class="where">École Supérieure de Technologie · Safi, Maroc</p></div>
+        <span class="lvl">DUT</span>
+      </li>
+      <li class="reveal">
+        <span class="when">Sept. 2021 — juin 2022</span>
+        <div><h3>Baccalauréat en Sciences et Technologies Électriques</h3><p class="where">Lycée Al Khawarizmi · Safi, Maroc</p></div>
+        <span class="lvl">BAC</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== 03 EXPÉRIENCES ===== -->
+<section class="block" id="experiences" aria-labelledby="h-exp">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">03</span>
+      <h2 id="h-exp">Expériences professionnelles</h2>
+    </div>
+    <div class="log">
+      <article class="entry reveal">
+        <div class="entry-side">
+          <span class="id">EXP-03</span>
+          <span class="date">Juin — juil. 2026</span>
+          <span class="co">Service Électronique et Instrumentation</span>
+        </div>
+        <div class="entry-main">
+          <span class="type">Stage technique</span>
+          <h3>Étude et analyse du système de protection MFT (Master Fuel Trip) de la chaudière</h3>
+          <p class="org"><strong>Safi Energy Company (SAFIEC)</strong> · Safi, Maroc</p>
+          <ul>
+            <li>Analyse du fonctionnement du système MFT et de son architecture de protection.</li>
+            <li>Étude et amélioration des conditions de déclenchement du système Master Fuel Trip.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="entry reveal">
+        <div class="entry-side">
+          <span class="id">EXP-02</span>
+          <span class="date">Avr. — juin 2024</span>
+          <span class="co">Service électrique, Unité de production sulfurique</span>
+        </div>
+        <div class="entry-main">
+          <span class="type">Stage de fin d’études</span>
+          <h3>La maintenance préventive de l’onduleur de PSIII</h3>
+          <p class="org"><strong>OCP</strong> · Safi, Maroc</p>
+          <ul>
+            <li>Analyse des besoins de maintenance et élaboration d’un plan de maintenance préventive.</li>
+            <li>Élaboration de check-lists de contrôle et identification des pièces de rechange nécessaires.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="entry reveal">
+        <div class="entry-side">
+          <span class="id">EXP-01</span>
+          <span class="date">Juil. — août 2023</span>
+          <span class="co">Service d’entretien électrique et instrumentation</span>
+        </div>
+        <div class="entry-main">
+          <span class="type">Stage d’initiation</span>
+          <h3>Étude de la chaîne de débit de soufre du four</h3>
+          <p class="org"><strong>OCP</strong> · Safi, Maroc</p>
+          <ul>
+            <li>Étude de la chaîne de régulation du débit de soufre et du procédé de fabrication de l’acide sulfurique.</li>
+            <li>Identification des pannes courantes et proposition de solutions.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 04 PROJETS ===== -->
+<section class="block" id="projets" aria-labelledby="h-proj">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">04</span>
+      <h2 id="h-proj">Projets académiques</h2>
+      <p>Master TIUF · Licence · DUT — filtrez par domaine.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filtrer les projets par domaine">
+      <button type="button" class="filter" data-filter="all" aria-pressed="true">Tous <span class="n" data-count="all"></span></button>
+      <button type="button" class="filter" data-filter="auto" aria-pressed="false">Automatisation <span class="n" data-count="auto"></span></button>
+      <button type="button" class="filter" data-filter="sim" aria-pressed="false">Simulation <span class="n" data-count="sim"></span></button>
+      <button type="button" class="filter" data-filter="cao" aria-pressed="false">Conception et modélisation <span class="n" data-count="cao"></span></button>
+      <button type="button" class="filter" data-filter="proto" aria-pressed="false">Prototypage <span class="n" data-count="proto"></span></button>
+    </div>
+    <p class="count" id="proj-count" aria-live="polite"></p>
+
+    <ul class="projects">
+      <!-- Pour ajouter une capture : insérer <img src="..." alt="..."> juste après .p-top -->
+      <li class="project" data-cat="auto">
+        <div class="p-top"><span class="ref">PRJ-01</span><span>Master TIUF · 2026</span></div>
+        <span class="cat">Automatisation</span>
+        <h3>Automatisation et digitalisation industrielle</h3>
+        <p>Projet intégrant un automate Siemens S7-1500, la communication OPC UA via KEPServer et UA Expert, et la visualisation des données avec Node-RED.</p>
+        <ul class="chips" aria-label="Outils"><li>S7-1500</li><li>OPC UA</li><li>KEPServer</li><li>UA Expert</li><li>Node-RED</li></ul>
+      </li>
+      <li class="project" data-cat="sim">
+        <div class="p-top"><span class="ref">PRJ-02</span><span>Master TIUF · 2026</span></div>
+        <span class="cat">Simulation</span>
+        <h3>Modélisation d’une ligne de chromage</h3>
+        <p>Modélisation de la ligne sous Arena et visualisation des indicateurs de performance avec Power BI.</p>
+        <ul class="chips" aria-label="Outils"><li>Arena</li><li>Power BI</li></ul>
+      </li>
+      <li class="project" data-cat="sim">
+        <div class="p-top"><span class="ref">PRJ-03</span><span>Master TIUF · 2026</span></div>
+        <span class="cat">Simulation</span>
+        <h3>Production d’hydrogène à partir du biogaz</h3>
+        <p>Simulation, analyse et optimisation du procédé sous DWSIM.</p>
+        <ul class="chips" aria-label="Outils"><li>DWSIM</li></ul>
+      </li>
+      <li class="project" data-cat="cao">
+        <div class="p-top"><span class="ref">PRJ-04</span><span>Master TIUF · 2026</span></div>
+        <span class="cat">Conception et modélisation</span>
+        <h3>Laboratoire interactif en réalité virtuelle</h3>
+        <p>Conception d’un laboratoire interactif en réalité virtuelle (VR) sous Unity 3D.</p>
+        <ul class="chips" aria-label="Outils"><li>Unity 3D</li><li>VR</li></ul>
+      </li>
+      <li class="project" data-cat="cao">
+        <div class="p-top"><span class="ref">PRJ-05</span><span>Master TIUF · 2026</span></div>
+        <span class="cat">Conception et modélisation</span>
+        <h3>Système d’irrigation intelligent</h3>
+        <p>Modélisation d’un système d’irrigation intelligent avec Cameo et SysML.</p>
+        <ul class="chips" aria-label="Outils"><li>Cameo Systems Modeler</li><li>SysML</li></ul>
+      </li>
+      <li class="project" data-cat="cao">
+        <div class="p-top"><span class="ref">PRJ-06</span><span>Master TIUF · 2026</span></div>
+        <span class="cat">Conception et modélisation</span>
+        <h3>Véhicule solaire</h3>
+        <p>Modélisation et assemblage d’un véhicule solaire sous SolidWorks.</p>
+        <ul class="chips" aria-label="Outils"><li>SolidWorks</li><li>CAO</li></ul>
+      </li>
+      <li class="project" data-cat="sim">
+        <div class="p-top"><span class="ref">PRJ-07</span><span>Licence · PFE · 2025</span></div>
+        <span class="cat">Simulation</span>
+        <h3>Gestion énergétique de la climatisation d’un véhicule hybride</h3>
+        <p>Projet de fin d’études : système intelligent de gestion énergétique, modélisé sur Matlab/Simulink.</p>
+        <ul class="chips" aria-label="Outils"><li>MATLAB</li><li>Simulink</li></ul>
+      </li>
+      <li class="project" data-cat="auto">
+        <div class="p-top"><span class="ref">PRJ-08</span><span>Licence · 2025</span></div>
+        <span class="cat">Automatisation</span>
+        <h3>Supervision d’un système de tri des pièces</h3>
+        <p>Programmation et supervision d’un système de tri des pièces sous TIA Portal.</p>
+        <ul class="chips" aria-label="Outils"><li>TIA Portal</li></ul>
+      </li>
+      <li class="project" data-cat="proto">
+        <div class="p-top"><span class="ref">PRJ-09</span><span>DUT · PFE · 2024</span></div>
+        <span class="cat">Prototypage</span>
+        <h3>Système d’arrosage automatique</h3>
+        <p>Conception d’un montage à base de carte Arduino, intégrant un capteur d’humidité du sol, un relais et une électrovanne.</p>
+        <ul class="chips" aria-label="Outils"><li>Arduino</li><li>Capteur d’humidité</li><li>Relais</li><li>Électrovanne</li></ul>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 05 COMPÉTENCES ===== -->
+<section class="block paper" id="competences" aria-labelledby="h-skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">05</span>
+      <h2 id="h-skills">Compétences</h2>
+      <p>Fiche technique — savoir-faire, outils, atouts et langues.</p>
+    </div>
+    <div class="sheet">
+      <div class="col-pro reveal">
+        <h3>Professionnelles <span>A</span></h3>
+        <ul class="spec">
+          <li><span class="k">Génie industriel</span><span class="v">Amélioration continue, Lean Manufacturing, PDCA, 5S, 5 Pourquoi, Ishikawa, Pareto, Gantt</span></li>
+          <li><span class="k">Maintenance industrielle</span><span class="v">Maintenance préventive et corrective, analyse des défaillances</span></li>
+          <li><span class="k">Automatisation</span><span class="v">Programmation d’automates, supervision, systèmes de commande</span></li>
+          <li><span class="k">Communication industrielle</span><span class="v">OPC UA, PROFINET, échanges de données industrielles</span></li>
+          <li><span class="k">Conception et modélisation 3D</span><span class="v">Modélisation et assemblage de systèmes, CAO</span></li>
+        </ul>
+      </div>
+      <div class="col-it reveal">
+        <h3>Informatique <span>B</span></h3>
+        <ul class="spec">
+          <li><span class="k">Automatisation et supervision</span><span class="v tools"><span>TIA Portal</span><span>Node-RED</span><span>KEPServerEX</span><span>UA Expert</span></span></li>
+          <li><span class="k">Simulation</span><span class="v tools"><span>MATLAB/Simulink</span><span>Arena</span><span>DWSIM</span></span></li>
+          <li><span class="k">Prototypage et programmation</span><span class="v tools"><span>Arduino IDE et ESP</span><span>Python</span><span>C</span><span>Machine Learning</span></span></li>
+          <li><span class="k">Conception et modélisation</span><span class="v tools"><span>SolidWorks</span><span>CATIA V5</span><span>Cameo Systems Modeler / SysML</span><span>Unity 3D</span></span></li>
+          <li><span class="k">Analyse et bureautique</span><span class="v tools"><span>Power BI</span><span>Excel</span><span>Word</span><span>PowerPoint</span></span></li>
+        </ul>
+      </div>
+      <div class="sheet-bottom">
+        <div class="reveal">
+          <h3>Atouts <span>C</span></h3>
+          <ul class="traits">
+            <li>Autonomie</li><li>Esprit d’équipe</li><li>Curiosité technique et capacité d’apprentissage</li><li>Esprit analytique</li><li>Rigueur et sens de l’organisation</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h3>Langues <span>D</span></h3>
+          <ul class="langs">
+            <li><span class="name">Arabe</span><span class="bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="lv">Maternelle</span></li>
+            <li><span class="name">Français</span><span class="bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="lv">B2</span></li>
+            <li><span class="name">Anglais</span><span class="bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="lv">B1+</span></li>
+          </ul>
+          <p class="note">Échelle : A1 → C2 (CECRL).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 06 CONTACT ===== -->
+<section class="contact" id="contact" aria-labelledby="h-contact">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <span class="sec-no reveal" style="display:inline-block;margin-bottom:24px">06</span>
+    <h2 id="h-contact" class="reveal">Lançons<br><span class="o">le projet</span></h2>
+    <p class="intro reveal">Disponible pour un stage PFE de 6 mois à partir de février 2027. Écrivez-moi ou appelez-moi directement.</p>
+    <ul class="channels reveal">
+      <li><a href="mailto:Hajar.SOUISSI@um6p.ma"><span class="k">E-mail</span><span class="v">Hajar.SOUISSI@um6p.ma</span></a></li>
+      <li><a href="tel:+212619802199"><span class="k">Téléphone</span><span class="v">+212 619-802 199</span></a></li>
+      <!-- À personnaliser : remplacer ce bloc par <a href="URL_LINKEDIN_EXACTE" rel="noopener">…</a> -->
+      <li><div class="static"><span class="k">LinkedIn</span><span class="v">@hajar-souissi</span></div></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Hajar Souissi — Benguerir, Maroc</span>
+    <span>Portfolio · <span id="year"></span></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.body.classList.remove('no-js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Reveal on scroll
+  var els = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(function(e){ e.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    els.forEach(function(e){ io.observe(e); });
+  }
+
+  // Project filters
+  var buttons = document.querySelectorAll('.filter');
+  var cards = document.querySelectorAll('.project');
+  var countEl = document.getElementById('proj-count');
+  var labels = {all:'tous domaines', auto:'Automatisation', sim:'Simulation', cao:'Conception et modélisation', proto:'Prototypage'};
+
+  document.querySelectorAll('[data-count]').forEach(function(n){
+    var c = n.getAttribute('data-count');
+    var total = c === 'all' ? cards.length : document.querySelectorAll('.project[data-cat="'+c+'"]').length;
+    n.textContent = String(total).padStart(2,'0');
+  });
+
+  function apply(f){
+    var shown = 0;
+    cards.forEach(function(card){
+      var ok = f === 'all' || card.getAttribute('data-cat') === f;
+      card.hidden = !ok;
+      if (ok) shown++;
+    });
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-filter') === f ? 'true' : 'false'); });
+    countEl.textContent = shown + (shown > 1 ? ' projets affichés' : ' projet affiché') + ' — ' + labels[f];
+  }
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-filter')); });
+  });
+  apply('all');
+
+  // Active nav link
+  var links = document.querySelectorAll('.nav a');
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window){
+    var navIo = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){
+          links.forEach(function(a){ a.removeAttribute('aria-current'); });
+          var a = map[en.target.id];
+          if (a) a.setAttribute('aria-current','true');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(map).forEach(function(id){ var s = document.getElementById(id); if (s) navIo.observe(s); });
+  }
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
